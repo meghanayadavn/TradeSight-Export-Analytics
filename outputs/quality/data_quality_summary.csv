@@ -1,0 +1,4 @@
+dataset,rows,duplicate_rows_flagged,missing_rows_flagged,missing_cells
+da_b2b_orders.csv,600,0,0,0
+da_product_catalogue.csv,50,0,0,0
+da_customer_profiles.csv,200,0,0,0

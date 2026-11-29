@@ -1,0 +1,1 @@
+source_row_number,customer_id,city,age_band,gender,acquisition_channel,first_purchase_date,total_orders,total_revenue,last_purchase_date,churned,duplicate_flag,missing_data_flag

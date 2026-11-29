@@ -1,0 +1,1 @@
+order_id,buyer_id,seller_id,category,order_date,quantity_units,unit_price_inr,total_value_inr,payment_terms,delivery_days,on_time_delivery,return_qty,repeat_buyer

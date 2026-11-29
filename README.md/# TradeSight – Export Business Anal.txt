@@ -1,0 +1,63 @@
+# TradeSight – Export Business Analytics
+
+## Project Overview
+TradeSight is a data analytics project focused on analyzing B2B order transactions, revenue performance, buyer activity, seller performance, delivery performance, and product returns.
+
+The project uses Python, SQL, Pandas, SQLite and Streamlit to process data and build an interactive analytics dashboard.
+
+## Business Objectives
+- Analyze total revenue and order performance.
+- Identify high-performing product categories.
+- Analyze buyer and seller activity.
+- Monitor on-time delivery performance.
+- Analyze product returns.
+- Visualize key business KPIs in an interactive dashboard.
+
+## Technology Stack
+- Python
+- Pandas
+- Matplotlib
+- Plotly
+- Streamlit
+- SQL
+- SQLite
+
+## Project KPIs
+- Total Orders: 600
+- Total Revenue: ₹3,968,829,214.20
+- Average Order Value: ₹6,614,715.36
+- Unique Buyers: 187
+- Unique Sellers: 80
+- On-Time Delivery Rate: 77.5%
+- Average Delivery Days: 23.49
+- Total Return Quantity: 15,242
+- Repeat Buyer Order Share: 37.83%
+
+## Dashboard
+The Streamlit dashboard provides:
+- Revenue KPIs
+- Order KPIs
+- Buyer and seller metrics
+- Monthly revenue trends
+- Revenue by category
+- Top buyers
+- Returns by category
+- Interactive filters
+
+## Project Structure
+- data: Source datasets and processed data
+- src: Python analytics scripts
+- sql: SQL analytical queries
+- dashboard: Streamlit dashboard
+- outputs: Generated reports and charts
+- reports: Project documentation
+
+## How to Run
+1. Install required packages:
+   pip install pandas matplotlib plotly streamlit
+
+2. Run the dashboard:
+   py -m streamlit run dashboard/app.py
+
+## Disclaimer
+This project uses a simulated dataset for educational and portfolio purposes. The business metrics represent analysis of the available dataset and should not be interpreted as verified export trade records.

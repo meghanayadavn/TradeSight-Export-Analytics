@@ -1,0 +1,9 @@
+validation_check,result
+total_records,600
+total_columns,13
+duplicate_rows,0
+rows_with_missing_data,0
+negative_quantity_rows,0
+return_exceeds_quantity_rows,0
+negative_order_value_rows,0
+rows_flagged_for_review,0

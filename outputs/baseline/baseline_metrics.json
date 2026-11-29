@@ -1,0 +1,9 @@
+{
+    "total_records": 600,
+    "total_columns": 13,
+    "duplicate_rows": 0,
+    "unique_orders": 600,
+    "unique_buyers": 187,
+    "unique_sellers": 80,
+    "total_return_quantity": 15242
+}

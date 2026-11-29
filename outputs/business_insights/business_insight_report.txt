@@ -1,0 +1,47 @@
+TRADESIGHT - BUSINESS INSIGHT REPORT
+==================================================
+Total Orders: 600
+Total Revenue INR: 3968829214.2
+Average Order Value INR: 6614715.36
+Unique Buyers: 187
+Unique Sellers: 80
+On-Time Delivery Rate Percent: 77.5
+Average Delivery Days: 23.49
+Total Return Quantity: 15242
+Repeat Buyer Order Share Percent: 37.83
+
+TOP REVENUE CATEGORY
+--------------------------------------------------
+IT Hardware: INR 510,430,591.87
+
+MONTHLY REVENUE
+--------------------------------------------------
+2023-01: INR 141,317,422.75
+2023-02: INR 191,889,750.30
+2023-03: INR 143,581,492.23
+2023-04: INR 211,900,517.93
+2023-05: INR 172,173,549.39
+2023-06: INR 181,838,930.38
+2023-07: INR 214,836,773.71
+2023-08: INR 95,343,721.92
+2023-09: INR 240,364,123.13
+2023-10: INR 211,227,747.01
+2023-11: INR 102,618,044.45
+2023-12: INR 187,567,544.39
+2024-01: INR 191,045,451.79
+2024-02: INR 108,092,659.66
+2024-03: INR 99,333,532.47
+2024-04: INR 180,729,792.63
+2024-05: INR 155,668,006.10
+2024-06: INR 120,112,960.79
+2024-07: INR 160,117,681.86
+2024-08: INR 116,761,064.61
+2024-09: INR 142,454,812.77
+2024-10: INR 198,456,084.47
+2024-11: INR 223,216,116.82
+2024-12: INR 178,181,432.64
+
+INTERPRETATION
+--------------------------------------------------
+On-time delivery is below 90%. Review delivery operations and delay reasons.
+Repeat buyer order share is at or above 30%. Continue monitoring buyer retention.
